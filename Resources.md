@@ -6,6 +6,8 @@
 
 ### Projects
 
+* [Approximate algorithmic](https://github.com/google/gemmlowp/blob/master/doc/less-than-8-bit.txt)
+
 ### Companies
 
 * [DeepScale](http://deepscale.ai/dnnTraining.html)
