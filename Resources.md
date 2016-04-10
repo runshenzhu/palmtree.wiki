@@ -16,3 +16,7 @@
 ### Models
 
 * [AlexNet](https://github.com/BVLC/caffe/tree/master/models/bvlc_alexnet)
+
+### Tutorial
+
+* https://www.youtube.com/watch?v=LxfUGhug-iQ
